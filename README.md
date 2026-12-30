@@ -32,18 +32,17 @@ evidence from one another.
 
 ## Installation
 
-### Install with HACS
+### Install from the Home Assistant Marketplace
 
-1. Open **HACS** in Home Assistant.
-2. Select **Integrations**.
-3. Open the three-dot menu and select **Custom repositories**.
-4. Enter `https://github.com/rellerton/kamado-joe-ha`.
-5. Select **Integration** as the category, then choose **Add**.
-6. Find **Kamado Joe (Unofficial)** and select **Download**.
-7. Restart Home Assistant when HACS requests it.
-8. Open **Settings > Devices & services**.
-9. Select **Add integration** and choose **Kamado Joe (Unofficial)**.
-10. Sign in with the Kamado Joe account that owns the grill.
+1. In Home Assistant 2026.11 or newer, open **Settings → Marketplace**.
+2. Search for **Kamado Joe (Unofficial)** and select **Install**.
+   The integration is in the catalog; no custom link is needed.
+3. Follow the setup prompt and restart Home Assistant if requested. To set it
+   up later, open **Settings → Devices & services → Add integration** and
+   choose **Kamado Joe (Unofficial)**.
+4. Sign in with the Kamado Joe account that owns the grill.
+
+For Home Assistant 2026.8–2026.10, use the manual instructions below.
 
 ### Manual installation
 
